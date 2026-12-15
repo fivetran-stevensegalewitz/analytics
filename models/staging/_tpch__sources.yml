@@ -1,0 +1,32 @@
+version: 2
+
+sources:
+  - name: tpch_now
+    database: raw
+    schema: tpch_now
+    tables:
+      - name: fct_order_items
+      - name: fct_orders
+      - name: lineitem
+      - name: order_items
+      - name: orders
+      - name: part_suppliers
+      - name: stg_tpch_line_items
+      - name: stg_tpch_orders
+      - name: stg_tpch_part_suppliers
+      - name: stg_tpch_parts
+      - name: stg_tpch_suppliers
+
+  - name: tpch_sf001
+    database: raw
+    schema: tpch_sf001
+    tables:
+      - name: customer
+      - name: lineitem
+      - name: nation
+      - name: orders
+      - name: part
+      - name: part_update_dt
+      - name: partsupp
+      - name: region
+      - name: supplier
