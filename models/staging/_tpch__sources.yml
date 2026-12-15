@@ -6,11 +6,29 @@ sources:
     schema: tpch_now
     tables:
       - name: fct_order_items
+        config:
+          freshness: 
+            warn_after: 
+              count: 1
+              period: day
+            error_after: 
+              count: 2
+              period: day
+            
+            
       - name: fct_orders
       - name: lineitem
       - name: order_items
+
       - name: orders
       - name: part_suppliers
+        columns:
+          - name: PS_SUPPKEY
+            tests:
+              - unique
+              - not_null
+              
+              
       - name: stg_tpch_line_items
       - name: stg_tpch_orders
       - name: stg_tpch_part_suppliers
