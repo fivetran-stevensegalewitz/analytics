@@ -11,7 +11,7 @@ part_suppliers as (
 )
 
 select
-    order_items.l_orderkey,
+    order_items.order_key,
     order_items.l_linenumber,
     order_items.l_partkey,
     order_items.l_suppkey,

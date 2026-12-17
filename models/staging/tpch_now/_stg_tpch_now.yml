@@ -1,0 +1,15 @@
+models:
+  - name: stg_tpch_now__lineitem
+    columns:
+      - name: order_key
+        data_tests:
+          - not_null
+          
+
+  - name: stg_tpch_now__orders
+    columns:
+      - name: order_key
+        data_tests:
+          - unique
+          - not_null
+          

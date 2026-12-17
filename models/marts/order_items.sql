@@ -11,7 +11,7 @@ orders as (
 )
 
 select
-    line_items.l_orderkey,
+    line_items.order_key,
     line_items.l_linenumber,
     line_items.l_partkey,
     line_items.l_suppkey,
@@ -38,4 +38,4 @@ select
     orders.o_shippriority,
     orders.o_comment
 from line_items
-left join orders on line_items.l_orderkey = orders.o_orderkey
+left join orders on line_items.order_key = orders.order_key

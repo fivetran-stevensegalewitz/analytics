@@ -9,7 +9,7 @@ source as (
 renamed as (
 
     select
-        o_orderkey,
+        o_orderkey as order_key,
         o_orderdate,
         o_ordertime,
         o_custkey,

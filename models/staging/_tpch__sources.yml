@@ -6,6 +6,7 @@ sources:
     schema: tpch_now
     tables:
       - name: lineitem
+
       - name: orders
 
   - name: tpch_sf001

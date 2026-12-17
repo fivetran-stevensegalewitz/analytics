@@ -9,7 +9,7 @@ source as (
 renamed as (
 
     select
-        l_orderkey,
+        l_orderkey as order_key,
         l_shipdate,
         l_commitdate,
         l_receiptdate,
