@@ -1,12 +1,12 @@
 with line_items as (
 
-    select * from {{ ref('stg_tpch_line_items') }}
+    select * from {{ ref('stg_tpch_now__lineitem') }}
 
 ),
 
 orders as (
 
-    select * from {{ ref('stg_tpch_orders') }}
+    select * from {{ ref('stg_tpch_now__orders') }}
 
 )
 
