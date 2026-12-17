@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: tpch_now
+    database: raw
+    schema: tpch_now
+    tables:
+      - name: lineitem
+        description: Raw line items. Each item that was purchased in an order.
+
+      - name: orders
+        description: Raw orders. One row per order.
+
+  - name: tpch_sf001
+    database: raw
+    schema: tpch_sf001
+    tables:
+      - name: partsupp
+      - name: part
+      - name: supplier

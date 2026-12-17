@@ -1,0 +1,4 @@
+data_tests:
+  - name: totalprice_is_positive
+    description: >
+      Total amount should always be positive.
