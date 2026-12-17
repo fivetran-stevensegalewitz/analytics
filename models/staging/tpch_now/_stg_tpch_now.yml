@@ -1,14 +1,18 @@
 models:
   - name: stg_tpch_now__lineitem
+    description: Each line item is a single item purchased in an order
     columns:
       - name: order_key
+        description: Foreign key to the order.
         data_tests:
           - not_null
           
 
   - name: stg_tpch_now__orders
+    description: Each order is a singular purchase.
     columns:
       - name: order_key
+        description: Primary key for the order.
         data_tests:
           - unique
           - not_null

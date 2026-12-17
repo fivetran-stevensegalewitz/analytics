@@ -6,8 +6,10 @@ sources:
     schema: tpch_now
     tables:
       - name: lineitem
+        description: Raw line items. Each item that was purchased in an order.
 
       - name: orders
+        description: Raw orders. One row per order.
 
   - name: tpch_sf001
     database: raw
